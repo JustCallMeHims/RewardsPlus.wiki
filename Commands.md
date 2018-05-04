@@ -1,0 +1,1 @@
+To use, perform command; /rewardsplus [alias: r+, rewards+, rplus]
